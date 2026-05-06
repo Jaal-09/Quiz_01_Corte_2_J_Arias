@@ -66,11 +66,21 @@ class DiscountedProduct : public Product{
             discountPercentage = _discountPercentage;
         }
 
+        //Metodos
         double calculateTotalWithDiscount(){
-            double total;
-            
+            double total = calTotal();
+            double discount = total * (discountPercentage / 100.0);
+            return total - discount;
         }
-}
+
+        void infoDiscount(){
+            info();
+            std::cout << "Descuento aplicado: " << discountPercentage << "%" << std::endl;
+            std::cout << "Total con descuento: " << calculateTotalWithDiscount() << std::endl;
+        }
+
+
+};
 
 
 
