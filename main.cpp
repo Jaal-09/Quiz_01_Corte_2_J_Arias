@@ -15,7 +15,21 @@ class Product{
             quantity = _quantity;
 
         }
-        
+    
+    //Setters
+        void setName(std::string _name){
+            name = _name;
+        }
+
+        void setPrice(double _price){
+            price = _price;
+        }
+
+        void setQuantity(int _quantity){
+            quantity = _quantity;
+        }
+
+    //Getters
 };
 
 int main(){
