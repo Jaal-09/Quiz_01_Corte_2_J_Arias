@@ -86,5 +86,10 @@ class DiscountedProduct : public Product{
 
 int main(){
 
+    std::string name;
+    double price;
+    int quantity;
+    double discount;
+
     return 0;
 }
