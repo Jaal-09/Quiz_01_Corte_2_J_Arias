@@ -91,5 +91,24 @@ int main(){
     int quantity;
     double discount;
 
+    std::cout << "=== MANEJO DE PRODUCTOS ===" << std::endl;
+    std::cout << "Ingrese la información del producto" << std::endl;
+
+    //Ingreso producto
+    std::cout << "Nombre del producto: ";
+    std::cin >> name;
+
+    //Ingreso precio
+    std::cout << "Precio del producto: ";
+    std::cin >> price;
+
+    //Ingreso la cantidad
+    std::cout << "Cantidad: ";
+    std::cin >> quantity;
+
+    //Descuento
+    std::cout << "Descuento elejido para el producto: ";
+    std::cin >> discount;
+
     return 0;
 }
