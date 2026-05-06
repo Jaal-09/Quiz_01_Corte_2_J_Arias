@@ -71,7 +71,7 @@ class Product{
 /**
  * @brief clase hija de producto DiscountedProduct
  * @param porcentaje de descuento
- * 
+ * @return informacion del descuento aplicado y el total con descuento
  * 
  */
 
@@ -109,11 +109,14 @@ class DiscountedProduct : public Product{
 
 int main(){
 
+    //Variables para guardar el producto
+
     std::string name;
     double price;
     int quantity;
     double discount;
 
+    //Menú
     std::cout << "=== MANEJO DE PRODUCTOS ===" << std::endl;
     std::cout << "Ingrese la información del producto" << std::endl;
 
