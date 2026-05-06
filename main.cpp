@@ -45,7 +45,32 @@ class Product{
         double calTotal(){
             return price * quantity;
         }
+
+        void info(){
+            
+            std::cout << "Nombre del producto: " << name << std::endl;
+            std::cout << "Precio Unitario: " << price << std::endl;
+            std::cout << "Cantidad: " << quantity << std::endl;
+
+            std::cout << "Total: " << calTotal() << std::endl;
+
+        }
 };
+
+class DiscountedProduct : public Product{
+    private:
+        double discountPercentage;
+
+    public:
+        DiscountedProduct(std::string _name, double _price, int _quantity, double _discountPercentage): Product(_name, _price, _quantity){
+            discountPercentage = _discountPercentage;
+        }
+
+        double calculateTotalWithDiscount(){
+            double total;
+            
+        }
+}
 
 
 
