@@ -1,8 +1,16 @@
 #include <iostream>
 #include <string>
 
+/**
+     * @brief Clase Product
+     * @param nombre del producto
+     * @param precio del producto
+     * @param cantidad del producto
+     */
+
 class Product{
 
+    
     private:
         std::string name;
         double price;
@@ -109,6 +117,12 @@ int main(){
     //Descuento
     std::cout << "Descuento elejido para el producto: ";
     std::cin >> discount;
+
+    //Crear el producto
+    DiscountedProduct product(name, price, quantity, discount);
+
+    //Mostrar el producto, su resultado
+    product.infoDiscount();
 
     return 0;
 }
