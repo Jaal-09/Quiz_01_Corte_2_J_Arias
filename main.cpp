@@ -41,7 +41,13 @@ class Product{
         int getQuantity(){
             return quantity;
         }
+
+        double calTotal(){
+            return price * quantity;
+        }
 };
+
+
 
 int main(){
 
