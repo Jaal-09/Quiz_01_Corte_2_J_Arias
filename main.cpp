@@ -30,6 +30,17 @@ class Product{
         }
 
     //Getters
+        std::string getName(){
+            return name;
+        }
+
+        double getPrice(){
+            return price;
+        }
+
+        int getQuantity(){
+            return quantity;
+        }
 };
 
 int main(){
