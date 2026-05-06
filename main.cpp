@@ -6,22 +6,24 @@
      * @param nombre del producto
      * @param precio del producto
      * @param cantidad del producto
+     * @return informacion del producto y el total
      */
 
 class Product{
 
-    
+    //Parametros
     private:
         std::string name;
         double price;
         int quantity;
-    
+
+
+    //Constructor del producto
     public:
         Product(std::string _name, double _price, int _quantity){
             name = _name;
             price = _price;
             quantity = _quantity;
-
         }
     
     //Setters
@@ -54,6 +56,7 @@ class Product{
             return price * quantity;
         }
 
+        //Metodo para retornar o mostrar la información
         void info(){
             
             std::cout << "Nombre del producto: " << name << std::endl;
@@ -65,22 +68,34 @@ class Product{
         }
 };
 
+/**
+ * @brief clase hija de producto DiscountedProduct
+ * @param porcentaje de descuento
+ * 
+ * 
+ */
+
 class DiscountedProduct : public Product{
+
+    //parametros
     private:
         double discountPercentage;
 
+    //Constructor del producto con descuento
     public:
         DiscountedProduct(std::string _name, double _price, int _quantity, double _discountPercentage): Product(_name, _price, _quantity){
             discountPercentage = _discountPercentage;
         }
 
         //Metodos
+        //realiza el calculo total y tambien calcula el descuento
         double calculateTotalWithDiscount(){
             double total = calTotal();
             double discount = total * (discountPercentage / 100.0);
             return total - discount;
         }
 
+        //Muestra el descuento
         void infoDiscount(){
             info();
             std::cout << "Descuento aplicado: " << discountPercentage << "%" << std::endl;
